@@ -1,0 +1,74 @@
+{
+  "restaurant": {
+    "id": "rest_001",
+    "name": "Demo Restaurant",
+    "lastUpdated": "2025-01-01T12:00:00Z",
+    "floorPlan": {
+      "zoomLevel": 1.0,
+      "gridSize": 10,
+      "canvasDimensions": { "width": 1200, "height": 800 },
+      "zones": [
+        {
+          "zoneId": "zone_1",
+          "name": "Main Dining",
+          "color": "#E3F2FD",
+          "tables": [
+            {
+              "tableId": "T1",
+              "label": "Table 1",
+              "type": "round",      
+              "status": "available", 
+              "position": { "x": 150, "y": 200 },
+              "size": { "radius": 40 },
+              "capacity": 4,
+              "isReserved": false,
+              "currentReservation": null,
+              "meta": {
+                "rotation": 0,
+                "draggable": true
+              },
+              "seats": [
+                { "seatId": "T1_S1", "angle": 0, "status": "empty" },
+                { "seatId": "T1_S2", "angle": 90, "status": "empty" },
+                { "seatId": "T1_S3", "angle": 180, "status": "empty" },
+                { "seatId": "T1_S4", "angle": 270, "status": "empty" }
+              ]
+            },
+            {
+              "tableId": "T2",
+              "label": "Table 2",
+              "type": "rectangle",
+              "status": "occupied",
+              "position": { "x": 150, "y": 150 },
+              "size": { "width": 120, "height": 60 },
+              "capacity": 6,
+              "isReserved": true,
+              "currentReservation": {
+                "reservationId": "R345",
+                "name": "John Smith",
+                "partySize": 4,
+                "time": "2025-01-01T18:30:00Z"
+              },
+              "meta": {
+                "rotation": 90,
+                "draggable": true
+              },
+              "seats": [
+                { "seatId": "T2_S1", "position": { "x": 0, "y": -30 }, "status": "occupied" },
+                { "seatId": "T2_S2", "position": { "x": 40, "y": -30 }, "status": "occupied" },
+                { "seatId": "T2_S3", "position": { "x": -40, "y": -30 }, "status": "empty" },
+                { "seatId": "T2_S4", "position": { "x": 0, "y": 30 }, "status": "empty" }
+              ]
+            }
+          ]
+        },
+        {
+          "zoneId": "zone_2",
+          "name": "Patio",
+          "color": "#FFF3E0",
+          "tables": []
+        }
+      ]
+    }
+  }
+}
